@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "U27Pjac2Yqk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DanielGalvez\\source\\repos\\CartService\\CartService.Infrastructure\\CartService.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DanielGalvez\\.nuget\\packages\\litedb\\5.0.21\\litedb.5.0.21.nupkg.sha512",
+    "C:\\Users\\DanielGalvez\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}

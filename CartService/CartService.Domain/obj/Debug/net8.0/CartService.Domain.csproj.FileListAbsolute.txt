@@ -1,0 +1,11 @@
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\bin\Debug\net8.0\CartService.Domain.deps.json
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\bin\Debug\net8.0\CartService.Domain.dll
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\bin\Debug\net8.0\CartService.Domain.pdb
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\CartService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\CartService.Domain.AssemblyInfoInputs.cache
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\CartService.Domain.AssemblyInfo.cs
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\CartService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\CartService.Domain.dll
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\refint\CartService.Domain.dll
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\CartService.Domain.pdb
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Domain\obj\Debug\net8.0\ref\CartService.Domain.dll

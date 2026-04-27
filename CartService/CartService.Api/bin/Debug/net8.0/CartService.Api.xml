@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CartService.Api</name>
+    </assembly>
+    <members>
+        <member name="M:CartService.Api.Controllers.CartsController.GetItems(System.String)">
+            <summary>Gets all items in the specified cart.</summary>
+        </member>
+        <member name="M:CartService.Api.Controllers.CartsController.AddItem(System.String,CartService.Api.DTOs.AddCartItemRequest)">
+            <summary>Adds an item to the cart. If the item already exists, its quantity is merged.</summary>
+        </member>
+        <member name="M:CartService.Api.Controllers.CartsController.RemoveItem(System.String,System.Int32)">
+            <summary>Removes an item from the cart by its id.</summary>
+        </member>
+    </members>
+</doc>

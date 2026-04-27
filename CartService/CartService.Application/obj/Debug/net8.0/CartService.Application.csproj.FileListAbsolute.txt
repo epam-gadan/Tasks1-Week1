@@ -1,0 +1,15 @@
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\bin\Debug\net8.0\CartService.Application.deps.json
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\bin\Debug\net8.0\CartService.Application.dll
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\bin\Debug\net8.0\CartService.Application.pdb
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\bin\Debug\net8.0\CartService.Domain.dll
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\bin\Debug\net8.0\CartService.Domain.pdb
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartService.Application.csproj.AssemblyReference.cache
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartService.Application.AssemblyInfoInputs.cache
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartService.Application.AssemblyInfo.cs
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartService.Application.csproj.CoreCompileInputs.cache
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartServ.CCFBBB11.Up2Date
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartService.Application.dll
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\refint\CartService.Application.dll
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\CartService.Application.pdb
+C:\Users\DanielGalvez\source\repos\CartService\CartService.Application\obj\Debug\net8.0\ref\CartService.Application.dll
